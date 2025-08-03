@@ -1,0 +1,10 @@
+Property gasStrategies already exists in ApprovalRequest
+Property gasStrategies already exists in CreateSendRequest
+Property gasStrategies already exists in CreateSwapRequest
+Property gasStrategies already exists in QuoteRequest
+Property gasEstimates already exists in ApprovalResponse
+Property gasEstimates already exists in CreateSwapResponse
+Property gasEstimates already exists in CreateSendResponse
+Property gasEstimates already exists in ClassicQuote
+Enum member JUPITER already exists in Routing
+Trading API types have been updated

@@ -1,0 +1,22 @@
+• Packages in scope: uniswap
+• Running tradingapi:generate:openapi, tradingapi:add-local-types in 1 packages
+• Remote caching disabled
+uniswap:tradingapi:generate:openapi: cache hit, replaying logs b370ccd1c8c17509
+uniswap:tradingapi:add-local-types: cache miss, executing f4859639d68e1c21
+uniswap:tradingapi:add-local-types: Property gasStrategies already exists in ApprovalRequest
+uniswap:tradingapi:add-local-types: Property gasStrategies already exists in CreateSendRequest
+uniswap:tradingapi:add-local-types: Property gasStrategies already exists in CreateSwapRequest
+uniswap:tradingapi:add-local-types: Property gasStrategies already exists in QuoteRequest
+uniswap:tradingapi:add-local-types: Property gasEstimates already exists in ApprovalResponse
+uniswap:tradingapi:add-local-types: Property gasEstimates already exists in CreateSwapResponse
+uniswap:tradingapi:add-local-types: Property gasEstimates already exists in CreateSendResponse
+uniswap:tradingapi:add-local-types: Property gasEstimates already exists in ClassicQuote
+uniswap:tradingapi:add-local-types: Enum member JUPITER already exists in Routing
+uniswap:tradingapi:add-local-types: Trading API types have been updated
+
+ Tasks:    2 successful, 2 total
+Cached:    1 cached, 2 total
+  Time:    2.546s 
+
+ >>> FULL TURBO
+
